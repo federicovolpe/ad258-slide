@@ -1,5 +1,5 @@
-# AD258 — mappe e schemi animati
+# AD258 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **AD258**.
+Corso **AD258** (Red Hat JBoss EAP 8): una mappa interattiva (11 capitoli, 26 scene) e 26 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/ad258-slide/
