@@ -139,7 +139,7 @@ h1{margin:2px 0 6px}
     <button class="btn" id="auto" type="button" aria-pressed="true">Pausa</button>
   </div>
   <nav class="scenes" id="scenes" aria-label="Scene"></nav>
-  <footer>AD258 · cap. 11 · 11.3 e 11.4 lab (appunti Lezione 5). Scenario ripreso dagli appunti: la kitchensink nel progetto eapoperator-monitoring, con un endpoint che simula un picco di CPU. Valori dagli appunti: oc autoscale deployment/an-application --min=5 --max=7 --cpu-percent=75; oc autoscale wildflyserver/my-jbosseap --cpu-percent=50 --min=1 --max=10; requests cpu 100m / limits cpu 200m, memory 1Gi; carico GET /rest/health/load/300; HPA min 1, max 5, soglia 50%; metriche JBoss EAP su porta 9990 /metrics. Il valore 90% e il conteggio di pod nelle animazioni sono illustrativi. Imprecisione negli appunti (lab 11.4): l'HPA è descritto sia come percentuale «del limite richiesto» sia come percentuale rispetto al request; il calcolo dell'HPA usa il request della CPU (qui 100m), non il limit (200m).
+  <footer>AD258 · cap. 11 · 11.3.. Scenario: la kitchensink nel progetto eapoperator-monitoring, con un endpoint che simula un picco di CPU. Valori: oc autoscale deployment/an-application --min=5 --max=7 --cpu-percent=75; oc autoscale wildflyserver/my-jbosseap --cpu-percent=50 --min=1 --max=10; requests cpu 100m / limits cpu 200m, memory 1Gi; carico GET /rest/health/load/300; HPA min 1, max 5, soglia 50%; metriche JBoss EAP su porta 9990 /metrics. Il valore 90% e il conteggio di pod nelle animazioni sono illustrativi.
     <span class="hint"> · <kbd>←</kbd> <kbd>→</kbd> per i passi</span></footer>
 </main>
 
